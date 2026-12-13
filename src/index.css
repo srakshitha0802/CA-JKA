@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Lato", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-ivory-canvas: #F8F4ED;
+  --color-champagne-surface: #EFE7DB;
+  --color-terracotta-500: #B87558;
+  --color-terracotta-600: #9F5C40;
+  --color-espresso-900: #302C28;
+  --color-gold-muted: #C6A66B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F8F4ED;
+    color: #302C28;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #9F5C40;
+    outline-offset: 2px;
+  }
+}
+
+/* Tactile fine architectural paper-weave texture (pure CSS gradients, zero external URLs) */
+.bg-editorial-texture {
+  background-image:
+    radial-gradient(rgba(198, 166, 107, 0.09) 0.75px, transparent 0.75px),
+    linear-gradient(125deg, rgba(239, 231, 219, 0.35) 0%, transparent 45%, rgba(198, 166, 107, 0.04) 100%);
+  background-size: 24px 24px, 100% 100%;
+}
+
+.bg-espresso-texture {
+  background-image:
+    radial-gradient(rgba(198, 166, 107, 0.12) 0.75px, transparent 0.75px),
+    linear-gradient(135deg, rgba(198, 166, 107, 0.06) 0%, transparent 55%);
+  background-size: 28px 28px, 100% 100%;
+}
+
+/* Gentle compositor-only drift for layered background curve ribbons */
+@keyframes wash-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-12px, 8px, 0) scale(1.016);
+  }
+}
+
+@keyframes ribbon-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(10px, -6px, 0);
+  }
+}
+
+.animate-wash-slow {
+  animation: wash-drift 20s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ribbon-float {
+  animation: ribbon-float 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Tabular numerals helper for phone numbers, dates, and indices */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
