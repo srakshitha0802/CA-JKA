@@ -97,7 +97,7 @@ export function ContactPage({defaultService}: ContactPageProps) {
                           >
                             +91 {phone.display}
                           </a>
-                          {phone.raw === '9884290063' && (
+                          {phone.raw === '6369379984' && (
                             <a
                               href={quickWhatsAppUrl}
                               target="_blank"
@@ -133,7 +133,7 @@ export function ContactPage({defaultService}: ContactPageProps) {
                       className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-bold text-[#E3C693] hover:text-white transition-colors tabular-nums"
                     >
                       <MessageCircle className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>Chat directly on WhatsApp (+91 98842 90063)</span>
+                      <span>Chat directly on WhatsApp (+91 6369 379 984)</span>
                       <ExternalLink className="w-3 h-3" aria-hidden="true" />
                     </a>
                   </div>

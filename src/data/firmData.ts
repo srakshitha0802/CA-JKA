@@ -69,11 +69,11 @@ export const FIRM_INFO = {
     mapsQuery: 'No. 58/84, Maddox Street, Choolai, Chennai 600112',
   },
   phones: [
+    {display: '6369 379 984', raw: '6369379984'},
     {display: '93606 68672', raw: '9360668672'},
     {display: '98842 90063', raw: '9884290063'},
-    {display: '63693 79984', raw: '6369379984'},
   ],
-  whatsappNumber: '919884290063',
+  whatsappNumber: '916369379984',
   email: 'jitenderkhushiandassociates@gmail.com',
   teamSize: '8–10 accomplished professionals',
 } as const;

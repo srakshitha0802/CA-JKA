@@ -114,7 +114,7 @@ export function Footer({onNavigate}: FooterProps) {
                   rel="noopener noreferrer"
                   className="hover:text-[#E3C693] transition-colors tabular-nums"
                 >
-                  WhatsApp: +91 98842 90063
+                  WhatsApp: +91 6369 379 984
                 </a>
               </div>
 

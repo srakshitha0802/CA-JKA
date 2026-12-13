@@ -150,7 +150,7 @@ export function ConsultationForm({defaultService = 'Audit & Assurance'}: Consult
         whatsappUrl: safeUrl,
         message: String(
           data.message ||
-            'Your enquiry is prepared for direct WhatsApp dispatch to +91 98842 90063.',
+            'Your enquiry is prepared for direct WhatsApp dispatch to +91 6369 379 984.',
         ),
         previewText: buildWhatsAppMessageText(form, refId),
       });
@@ -161,7 +161,7 @@ export function ConsultationForm({defaultService = 'Audit & Assurance'}: Consult
     } catch {
       const fallbackUrl = buildFallbackWhatsAppUrl(form);
       setServerError(
-        'Could not reach the server. Click below to send your enquiry directly on WhatsApp (+91 98842 90063).',
+        'Could not reach the server. Click below to send your enquiry directly on WhatsApp (+91 6369 379 984).',
       );
       triggerDirectWhatsAppLink(fallbackUrl);
     } finally {
@@ -199,7 +199,7 @@ export function ConsultationForm({defaultService = 'Audit & Assurance'}: Consult
               className="inline-flex items-center gap-2 rounded-full bg-[#1E6F4E] px-6 py-3 text-xs sm:text-sm font-bold text-white hover:bg-[#17583D] transition-colors min-h-[44px] shadow-xs"
             >
               <MessageCircle className="w-4 h-4" aria-hidden="true" />
-              <span>Send Message on WhatsApp (+91 98842 90063)</span>
+              <span>Send Message on WhatsApp (+91 6369 379 984)</span>
             </a>
             <button
               type="button"
@@ -252,7 +252,7 @@ export function ConsultationForm({defaultService = 'Audit & Assurance'}: Consult
         </h3>
         <p className="mt-1.5 text-sm text-[#5A5248]">
           Fill in your details below to send a prefilled WhatsApp message directly to our Chennai
-          office (+91 98842 90063).
+          office (+91 6369 379 984).
         </p>
       </div>
 
@@ -271,7 +271,7 @@ export function ConsultationForm({defaultService = 'Audit & Assurance'}: Consult
               className="inline-flex items-center gap-1.5 text-xs font-bold underline text-red-900"
             >
               <MessageCircle className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>Send directly on WhatsApp (+91 98842 90063)</span>
+              <span>Send directly on WhatsApp (+91 6369 379 984)</span>
             </a>
           </div>
         </div>
@@ -449,7 +449,7 @@ export function ConsultationForm({defaultService = 'Audit & Assurance'}: Consult
           ) : (
             <>
               <MessageCircle className="w-4 h-4" aria-hidden="true" />
-              <span>Send via WhatsApp (+91 98842 90063)</span>
+              <span>Send via WhatsApp (+91 6369 379 984)</span>
             </>
           )}
         </button>

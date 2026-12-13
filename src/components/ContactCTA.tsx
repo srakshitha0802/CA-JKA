@@ -109,7 +109,7 @@ export function ContactCTA({onNavigate}: ContactCTAProps) {
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-[#C6A66B]/45 bg-[#302C28]/80 px-5 py-2.5 text-xs font-bold tracking-wide text-[#E3C693] hover:bg-[#3E3833] hover:text-white transition-colors whitespace-nowrap min-h-[40px]"
               >
                 <MessageCircle className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>WhatsApp +91 98842 90063</span>
+                <span>WhatsApp +91 6369 379 984</span>
               </a>
             </div>
           </div>
